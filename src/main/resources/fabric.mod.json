@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "randommorph",
+	"version": "${version}",
+	"name": "Random Morph",
+	"description": "Every minute you turn into a random mob. With the Identity 2 mod installed you also look like the mob.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/randommorph/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.randommorph.RandomMorphMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"identity2": "*"
+	}
+}
